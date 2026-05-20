@@ -1,0 +1,10 @@
+{
+  "id": "iot",
+  "name": "IoT",
+  "version": "0.1",
+  "description": "Manage IoT device integration via API or MQTT",
+  "sidebar": {
+    "icon": "fas fa-network",
+    "label": "IoT"
+  }
+}
